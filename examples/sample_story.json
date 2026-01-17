@@ -1,0 +1,15 @@
+{
+  "concept": "A lone astronaut discovers a garden on Mars",
+  "description": "Sample story concept for testing GhostyStudio pipeline",
+  "settings": {
+    "structure": "heroes_journey",
+    "target_duration": 120,
+    "scene_count": 8
+  },
+  "notes": [
+    "This is a sample concept for testing the production pipeline",
+    "The astronaut represents humanity's search for meaning",
+    "The garden represents hope and life persisting against odds",
+    "Consider themes of isolation, discovery, and wonder"
+  ]
+}
